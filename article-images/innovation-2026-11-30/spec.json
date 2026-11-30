@@ -1,0 +1,68 @@
+{
+ "prefix": "innovation",
+ "kicker": "INNOVATION STATION",
+ "title": [
+  "Sierra at $30 Billion",
+  "What 75x ARR Assumes"
+ ],
+ "gold": 1,
+ "dek": [
+  "A $1.75 billion Series F roughly doubled the price in under seven months.",
+  "Here is the growth path the new price quietly needs."
+ ],
+ "stats": [
+  [
+   "$30B",
+   "Series F valuation",
+   "Nov 23, 2026"
+  ],
+  [
+   "$1.75B",
+   "New money raised",
+   "Greenoaks, Lightspeed led"
+  ],
+  [
+   "75x",
+   "Price to ARR",
+   "Ceiling: ARR is $400M+"
+  ],
+  [
+   "5.8%",
+   "Stake the round bought",
+   "On a post-money basis"
+  ]
+ ],
+ "sources": "Sierra (Oct 30), TechCrunch (May 4), CMSWire, Dealroom, AI Funding Tracker. Ratios: Finance Forward arithmetic.",
+ "chart": {
+  "name": "arr",
+  "title": "Sierra's ARR doubled in five months",
+  "subtitle": "Annual recurring revenue milestones Sierra and TechCrunch reported, $ millions",
+  "note": "Late May 2026 is estimated: six months after $100M, per Sierra's stated doubling time. $400M+ was reached the week of Oct 30, 2026.",
+  "rows": [
+   [
+    "Late Nov 2025",
+    100,
+    "$100M",
+    "grey"
+   ],
+   [
+    "Early Feb 2026",
+    150,
+    "$150M",
+    "grey"
+   ],
+   [
+    "About late May 2026 (estimated)",
+    200,
+    "$200M",
+    "blue"
+   ],
+   [
+    "Late Oct 2026",
+    400,
+    "$400M+",
+    "gold"
+   ]
+  ]
+ }
+}
