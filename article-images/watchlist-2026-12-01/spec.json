@@ -1,0 +1,16 @@
+{
+  "prefix": "watchlist",
+  "kicker": "THE WATCHLIST",
+  "title": ["Salesforce Before Earnings", "What the Price Expects"],
+  "gold": 1,
+  "dek": ["The stock sits about 26% below its 52-week high going into Wednesday's report.", "Strip out one-time gains and the multiple tells a clearer story."],
+  "stats": [["$198.21", "share price,", "Nov 27 close"], ["11.9x", "guided FY27", "non-GAAP EPS"], ["14.5x", "about, without", "investment gains"], ["$11.46B", "Q3 revenue", "consensus"]],
+  "sources": "Salesforce Q1 and Q2 FY27 releases, Salesforce IR, MarketBeat, TipRanks, Sierra. Ratios: Finance Forward arithmetic.",
+  "chart": {
+    "name": "multiples",
+    "title": "Two prices for AI agents",
+    "subtitle": "Value divided by each company's own annual revenue measure, times",
+    "note": "Sierra: $30B private valuation over $400M+ ARR. Salesforce: about $163B market value over its $46.25B FY27 revenue guide midpoint.",
+    "rows": [["Sierra, private valuation to ARR", 75, "75x", "gold"], ["Salesforce, market value to FY27 revenue guidance", 3.5, "about 3.5x", "blue"]]
+  }
+}
