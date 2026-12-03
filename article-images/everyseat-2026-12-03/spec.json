@@ -1,0 +1,16 @@
+{
+  "prefix": "everyseat",
+  "kicker": "EVERY SEAT",
+  "title": ["A Record Quarter.", "Still a 15% Discount."],
+  "gold": 1,
+  "dek": ["Marvell beat and raised on December 1. A day later, Lumentum", "still closed 15% below the Marvell stock its holders are owed."],
+  "stats": [["15%", "Lumentum below deal", "value, Dec 2 close"], ["4.5", "Marvell shares per", "Lumentum share"], ["$1,132", "value per share", "as announced Nov 2"], ["$693", "value per share", "at the Dec 2 close"]],
+  "sources": "merger announcement and Form 8-K, Nov 2, 2026; closing prices Dec 2, 2026",
+  "chart": {
+    "name": "price",
+    "title": "The ratio held. The dollar value did not.",
+    "subtitle": "Value of one Lumentum share, in dollars",
+    "note": "Deal value = 4.5 x Marvell's closing price. Before the deal = Lumentum's October 28 close.",
+    "rows": [["Lumentum before the deal (Oct 28 close)", 913.95, "$913.95", "grey"], ["Deal value as announced (Nov 2)", 1132, "$1,132", "blue"], ["Deal value at the Dec 2 close", 692.64, "$693", "blue"], ["Lumentum's own price at the Dec 2 close", 587.32, "$587.32", "gold"]]
+  }
+}
