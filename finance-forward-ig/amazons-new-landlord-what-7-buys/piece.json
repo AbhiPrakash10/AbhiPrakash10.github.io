@@ -1,0 +1,11 @@
+{
+  "k": "BRICKS AND BOX SCORES",
+  "t": ["Amazon's New Landlord:", "What 7% Buys", "in a Data Center"],
+  "d": "Blackstone's new data center trust is paying $5.0 billion for 13 Amazon-leased buildings. The twelve-year lease pays back roughly the price.",
+  "n": [
+    ["7.0%", "initial cap rate on the 13-building portfolio"],
+    ["$5.0B", "portfolio value, 647 MW in two states"],
+    ["$4.9B", "rent over the twelve-year lease, by my arithmetic"]
+  ],
+  "v": "A twelve-year bond plus an option on a building. The lease roughly hands back the price, so the return rests on the buildings' later value and the cost of debt."
+}
