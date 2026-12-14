@@ -1,0 +1,8 @@
+{
+  "k": "LESSONS LEARNED",
+  "t": ["Paid in Paper:", "Who Carries", "the Risk?"],
+  "d": "A cash deal ends the seller's risk at closing. A stock deal hands it over. The exchange ratio decides how much, and to whom.",
+  "lk": "WHO CARRIES THE RISK",
+  "l": ["Fixed ratio: the target's holders carry the buyer's price risk", "Floating ratio: the buyer's holders absorb the extra dilution", "Collar: fixed inside a band, floating outside it", "After closing: sellers own part of whatever comes next"],
+  "v": "I ask two questions: what ratio structure did the target accept, and would I want the buyer's shares today? Cash is a price; stock is a stake."
+}
