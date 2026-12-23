@@ -1,0 +1,187 @@
+{
+  "slug": "ramp-multiple",
+  "date": "2026-12-21",
+  "column": "innovation-station",
+  "subject": "Ramp",
+  "article": "Ramp’s $78 Billion Price Went Up 77%. The Multiple Didn’t.",
+  "headline": "Ramp’s {{v3long}} Price Went Up {{rise}}. The Multiple Didn’t.",
+  "idea": {
+    "big": "{{m3big}}",
+    "line": "yearly revenue in December, against up to {{m1big}} in June, at a higher price"
+  },
+  "split": {
+    "on": "The new price",
+    "investor": "No richer than October",
+    "advisor": "A higher bar to exit",
+    "from": "Article, Where they disagree: \"The investor sees a growth-adjusted price that is no richer than October’s. The advisor sees a company that keeps raising the floor it must eventually exit above.\""
+  },
+  "art": {
+    "draw": "card-stacks",
+    "stacks": [
+      {
+        "id": "m1",
+        "price": "{{v1}} price",
+        "when": "June"
+      },
+      {
+        "id": "m2",
+        "price": "{{v2}} price",
+        "when": "October"
+      },
+      {
+        "id": "m3",
+        "price": "{{v3}} price",
+        "when": "December",
+        "hot": true
+      }
+    ],
+    "sources": [
+      "GIC, June 4, 2026",
+      "Ramp announcements of October 15 and December 16, 2026, reported by Pulse 2.0"
+    ],
+    "credit": "Ramp announcements; multiples are our math",
+    "proof": "Ramp releases of June 4, October 15 and December 16, 2026. Multiples are our math and are ceilings, because Ramp reports revenue as “more than.”",
+    "simplified": "One card is one times revenue. December uses expected year-end revenue."
+  },
+  "slides": {
+    "numbers": [
+      {
+        "big": "{{v3}}",
+        "text": "Ramp’s price in December, up {{rise}} from {{v1}} in June"
+      },
+      {
+        "big": "{{r3}}",
+        "text": "yearly revenue Ramp expects to pass by the end of 2026"
+      },
+      {
+        "big": "{{m3}}",
+        "text": "price divided by revenue, against up to {{m1}} in June"
+      }
+    ],
+    "source": "Ramp announcements of June 4 and December 16, 2026, via GIC and Pulse 2.0. The multiples and the percentage are our math.",
+    "view": "The June price was the one that paid ahead; December paid for revenue that has already shown up, at roughly the same multiple as October."
+  },
+  "numbers": [
+    {
+      "id": "v1",
+      "value": 44,
+      "format": "$#B",
+      "kind": "sourced",
+      "source": "Ramp Series F valuation",
+      "url": "https://www.gic.com.sg/newsroom/all/ramp-raises-series-f-at-44-billion-valuation/",
+      "asOf": "2026-06-04"
+    },
+    {
+      "id": "v2",
+      "value": 60,
+      "format": "$#B",
+      "kind": "sourced",
+      "source": "Ramp October valuation",
+      "url": "https://pulse2.com/ramp-raises-1-85-billion-at-60-billion-valuation-as-annualized-revenue-exceeds-2-billion/",
+      "asOf": "2026-10-15"
+    },
+    {
+      "id": "v3",
+      "value": 78,
+      "format": "$#B",
+      "kind": "sourced",
+      "source": "Ramp December valuation",
+      "url": "https://pulse2.com/ramp-raises-3-billion-at-78-billion-valuation-for-ai-finance-platform/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "id": "v3long",
+      "value": 78,
+      "format": "$# Billion",
+      "kind": "sourced",
+      "source": "Ramp December valuation",
+      "url": "https://pulse2.com/ramp-raises-3-billion-at-78-billion-valuation-for-ai-finance-platform/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "id": "r1",
+      "value": 1,
+      "format": "$#B+",
+      "kind": "sourced",
+      "source": "Annualized revenue, more than",
+      "url": "https://www.gic.com.sg/newsroom/all/ramp-raises-series-f-at-44-billion-valuation/",
+      "asOf": "2026-06-01"
+    },
+    {
+      "id": "r2",
+      "value": 2,
+      "format": "$#B+",
+      "kind": "sourced",
+      "source": "Annualized revenue, more than",
+      "url": "https://pulse2.com/ramp-raises-1-85-billion-at-60-billion-valuation-as-annualized-revenue-exceeds-2-billion/",
+      "asOf": "2026-10-15"
+    },
+    {
+      "id": "r3",
+      "value": 2.5,
+      "format": "$#.0B",
+      "kind": "sourced",
+      "source": "Annualized revenue expected by year end, more than",
+      "url": "https://pulse2.com/ramp-raises-3-billion-at-78-billion-valuation-for-ai-finance-platform/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "id": "m1",
+      "calc": "v1 / r1",
+      "format": "#x",
+      "kind": "derived",
+      "source": "Our arithmetic: valuation divided by revenue floor",
+      "url": "https://www.gic.com.sg/newsroom/all/ramp-raises-series-f-at-44-billion-valuation/",
+      "asOf": "2026-06-04"
+    },
+    {
+      "id": "m1big",
+      "calc": "v1 / r1",
+      "format": "#x",
+      "kind": "derived",
+      "source": "Our arithmetic: valuation divided by revenue floor",
+      "url": "https://www.gic.com.sg/newsroom/all/ramp-raises-series-f-at-44-billion-valuation/",
+      "asOf": "2026-06-04"
+    },
+    {
+      "id": "m2",
+      "calc": "v2 / r2",
+      "format": "#x",
+      "kind": "derived",
+      "source": "Our arithmetic: valuation divided by revenue floor",
+      "url": "https://pulse2.com/ramp-raises-1-85-billion-at-60-billion-valuation-as-annualized-revenue-exceeds-2-billion/",
+      "asOf": "2026-10-15"
+    },
+    {
+      "id": "m3",
+      "calc": "v3 / r3",
+      "format": "#.0x",
+      "kind": "derived",
+      "source": "Our arithmetic: valuation divided by expected revenue floor",
+      "url": "https://pulse2.com/ramp-raises-3-billion-at-78-billion-valuation-for-ai-finance-platform/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "id": "m3big",
+      "calc": "v3 / r3",
+      "format": "#x",
+      "kind": "derived",
+      "source": "Our arithmetic: valuation divided by expected revenue floor",
+      "url": "https://pulse2.com/ramp-raises-3-billion-at-78-billion-valuation-for-ai-finance-platform/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "id": "rise",
+      "calc": "(v3 / v1 - 1) * 100",
+      "format": "#%",
+      "kind": "derived",
+      "source": "Our arithmetic: June to December change",
+      "url": "https://pulse2.com/ramp-raises-3-billion-at-78-billion-valuation-for-ai-finance-platform/",
+      "asOf": "2026-12-16"
+    }
+  ],
+  "alt": {
+    "card": "Ramp’s price rose {{rise}} from {{v1}} in June to {{v3}} in December, but the price fell from up to {{m1}} yearly revenue to about {{m3}}. Three stacks of corporate cards show the multiples {{m1}}, {{m2}} and {{m3}}. The investor sees a price no richer than October’s. The advisor sees a higher bar to exit.",
+    "cover": "Cover for Ramp’s {{v3long}} Price Went Up {{rise}}. The Multiple Didn’t. Stacks of cards show {{m1}} revenue in June, {{m2}} in October and {{m3}} in December."
+  }
+}

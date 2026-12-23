@@ -1,0 +1,161 @@
+{
+  "slug": "break-fee",
+  "date": "2026-12-20",
+  "column": "lessons-learned",
+  "subject": "Break fees",
+  "article": "The $2.8 Billion Exit: What a Break Fee Really Buys",
+  "headline": "The {{feelong}} Exit: What a Break Fee Really Buys",
+  "idea": {
+    "big": "{{fee}}",
+    "line": "is what Paramount paid Netflix so Warner Bros. Discovery could leave their deal"
+  },
+  "split": {
+    "on": "The seller’s fee",
+    "investor": "As small as possible",
+    "advisor": "Enough to win a bid",
+    "from": "Article, Where they disagree: \"The investor wants the target’s fee as small as possible... The advisor knows that without some protection the first bid may never arrive.\""
+  },
+  "art": {
+    "draw": "toll-gate",
+    "sources": [
+      "Warner Bros. Discovery Form 8-K, February 27, 2026",
+      "Netflix and Warner Bros. announcement, December 5, 2025"
+    ],
+    "credit": "Warner Bros. Discovery Form 8-K; the share is our math",
+    "proof": "Warner Bros. Discovery Form 8-K, February 27, 2026, and the December 5, 2025 announcement. The percentage is our math.",
+    "simplified": "The arm is the Netflix deal’s equity value; the colored tip is the fee, to scale."
+  },
+  "slides": {
+    "numbers": [
+      {
+        "big": "{{fee}}",
+        "text": "paid to Netflix on February 27, 2026, when its deal ended"
+      },
+      {
+        "big": "{{share}}",
+        "text": "of the {{equity}} equity value Netflix had agreed to pay"
+      },
+      {
+        "big": "{{rev}}",
+        "text": "what Netflix would have owed if the deal had failed to close, as reported"
+      }
+    ],
+    "source": "Warner Bros. Discovery Form 8-K, February 27, 2026; December 5, 2025 announcement; Fortune and Axios. The percentage is our math.",
+    "view": "The headline price assumes the deal closes; the fees say what each side has agreed to pay if it does not."
+  },
+  "numbers": [
+    {
+      "id": "fee",
+      "value": 2.8,
+      "format": "$#.0B",
+      "kind": "sourced",
+      "source": "Termination fee paid to Netflix",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000018/disca-20260227.htm",
+      "asOf": "2026-02-27"
+    },
+    {
+      "id": "feelong",
+      "value": 2.8,
+      "format": "$#.0 Billion",
+      "kind": "sourced",
+      "source": "Termination fee paid to Netflix",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000018/disca-20260227.htm",
+      "asOf": "2026-02-27"
+    },
+    {
+      "id": "equity",
+      "value": 72,
+      "format": "$#.0B",
+      "kind": "sourced",
+      "source": "Equity value of the Netflix agreement",
+      "url": "https://www.aap.com.au/aapreleases/cision20251205ae40218",
+      "asOf": "2025-12-05"
+    },
+    {
+      "id": "share",
+      "calc": "fee / equity * 100",
+      "format": "#.0%",
+      "kind": "derived",
+      "source": "Our arithmetic: fee divided by equity value",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000018/disca-20260227.htm",
+      "asOf": "2026-02-27"
+    },
+    {
+      "id": "rev",
+      "value": 5.8,
+      "format": "$#.0B",
+      "kind": "sourced",
+      "source": "Fee Netflix would owe, reported by Fortune and Axios",
+      "url": "https://fortune.com/2025/12/05/netflix-to-buy-warner-bros-in-72-billion-cash-stock-deal/",
+      "asOf": "2025-12-05"
+    },
+    {
+      "id": "p1",
+      "value": 3,
+      "format": "$#.0B",
+      "kind": "sourced",
+      "source": "Fee Warner would owe Paramount",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000018/disca-20260227.htm",
+      "asOf": "2026-02-27"
+    },
+    {
+      "id": "p2",
+      "value": 7,
+      "format": "$#.0B",
+      "kind": "sourced",
+      "source": "Regulatory fee Paramount would owe",
+      "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000018/disca-20260227.htm",
+      "asOf": "2026-02-27"
+    },
+    {
+      "id": "ad",
+      "value": 1,
+      "format": "$#.0B",
+      "kind": "sourced",
+      "source": "Fee Adobe paid Figma",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000065/adbe-20240301.htm",
+      "asOf": "2024-03-01"
+    }
+  ],
+  "figures": [
+    {
+      "id": "five-fees",
+      "type": "bars",
+      "title": "Buyers promised more than sellers did, and only two fees were paid",
+      "measure": "Termination fees in three deals, in billions of US dollars",
+      "bars": [
+        {
+          "id": "fee",
+          "label": "To Netflix",
+          "note": "From Warner, paid"
+        },
+        {
+          "id": "rev",
+          "label": "To Warner",
+          "note": "From Netflix"
+        },
+        {
+          "id": "p1",
+          "label": "To Paramount",
+          "note": "From Warner"
+        },
+        {
+          "id": "p2",
+          "label": "To Warner",
+          "note": "From Paramount"
+        },
+        {
+          "id": "ad",
+          "label": "To Figma",
+          "note": "From Adobe, paid"
+        }
+      ],
+      "source": "Sources: Warner Bros. Discovery Form 8-K, February 27, 2026; Fortune and Axios, December 5, 2025; Adobe quarterly report, March 1, 2024. Paramount paid the first fee on Warner’s behalf.",
+      "alt": "Bar chart of five termination fees: Warner to Netflix {{fee}}, paid; Netflix to Warner {{rev}}; Warner to Paramount {{p1}}; Paramount to Warner {{p2}}; Adobe to Figma {{ad}}, paid."
+    }
+  ],
+  "alt": {
+    "card": "Paramount paid Netflix {{fee}} so Warner Bros. Discovery could leave its signed deal, about {{share}} of the {{equity}} equity value. A toll gate’s arm stands for the price and its colored tip for the fee. The investor wants the fee small. The advisor wants it big enough to win a first bid.",
+    "cover": "Cover for The {{feelong}} Exit. A toll gate arm stands for a {{equity}} price, with a small colored tip for the {{fee}} fee."
+  }
+}

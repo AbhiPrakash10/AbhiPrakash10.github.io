@@ -1,0 +1,140 @@
+{
+  "slug": "fmc-advance-payments",
+  "date": "2026-12-22",
+  "column": "watchlist",
+  "subject": "FMC Corporation",
+  "article": "$50 Million Saved, $453 Million Assumed",
+  "headline": "{{divlong}} Saved, {{advlong}} Assumed",
+  "idea": {
+    "big": "{{adv}}",
+    "line": "paid early by customers is a bigger number than the {{div}} dividend FMC suspended"
+  },
+  "split": {
+    "on": "What it changes",
+    "investor": "What is left for owners",
+    "advisor": "Time and flexibility",
+    "from": "Article, Where they disagree: \"the advisor is measuring survival and flexibility, while the investor is measuring what is left after everyone else has been paid.\""
+  },
+  "art": {
+    "draw": "jugs",
+    "items": [
+      {
+        "id": "adv",
+        "label": [
+          "Customers paid",
+          "in advance"
+        ],
+        "hot": true
+      },
+      {
+        "id": "int",
+        "label": [
+          "Interest",
+          "cost, 2026"
+        ]
+      },
+      {
+        "id": "div",
+        "label": [
+          "Dividend",
+          "saved a year"
+        ]
+      }
+    ],
+    "sources": [
+      "FMC Form 10-Q, September 30, 2026",
+      "FMC release, December 21, 2026",
+      "FMC third-quarter slides"
+    ],
+    "credit": "FMC filings; interest is the midpoint of guidance",
+    "proof": "FMC filings. Advance payments at December 31, 2025. Interest is the midpoint of 2026 guidance.",
+    "simplified": "Generic jugs; their areas match the dollars. I hold no position in FMC Corporation."
+  },
+  "slides": {
+    "numbers": [
+      {
+        "big": "{{adv}}",
+        "text": "customers had paid FMC in advance at December 31, 2025"
+      },
+      {
+        "big": "{{int}}",
+        "text": "interest cost in 2026, at the midpoint of company guidance"
+      },
+      {
+        "big": "{{div}}",
+        "text": "saved each year by suspending the dividend"
+      }
+    ],
+    "source": "FMC Form 10-Q, release of December 21, 2026, and third-quarter slides. I hold no position in FMC Corporation.",
+    "view": "A forecast that depends on other people paying early is a forecast about confidence, and FMC has told us it can no longer make that forecast for 2026."
+  },
+  "numbers": [
+    {
+      "id": "adv",
+      "value": 453.1,
+      "format": "$#M",
+      "kind": "sourced",
+      "source": "Advance payments from customers, balance sheet",
+      "url": "https://www.sec.gov/Archives/edgar/data/37785/000003778526000171/fmc-20260930.htm",
+      "asOf": "2025-12-31"
+    },
+    {
+      "id": "advlong",
+      "value": 453.1,
+      "format": "$# Million",
+      "kind": "sourced",
+      "source": "Advance payments from customers, balance sheet",
+      "url": "https://www.sec.gov/Archives/edgar/data/37785/000003778526000171/fmc-20260930.htm",
+      "asOf": "2025-12-31"
+    },
+    {
+      "id": "div",
+      "value": 50,
+      "format": "$#M",
+      "kind": "sourced",
+      "source": "Annual saving from suspending the dividend",
+      "url": "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html",
+      "asOf": "2026-12-21"
+    },
+    {
+      "id": "divlong",
+      "value": 50,
+      "format": "$# Million",
+      "kind": "sourced",
+      "source": "Annual saving from suspending the dividend",
+      "url": "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html",
+      "asOf": "2026-12-21"
+    },
+    {
+      "id": "lo",
+      "value": 270,
+      "format": "$#M",
+      "kind": "sourced",
+      "source": "2026 interest guidance, low end",
+      "url": "https://s21.q4cdn.com/968238644/files/content_files/3Q26-Earnings-Slides-_v9_.pdf",
+      "asOf": "2026-09-30"
+    },
+    {
+      "id": "hi",
+      "value": 280,
+      "format": "$#M",
+      "kind": "sourced",
+      "source": "2026 interest guidance, high end",
+      "url": "https://s21.q4cdn.com/968238644/files/content_files/3Q26-Earnings-Slides-_v9_.pdf",
+      "asOf": "2026-09-30"
+    },
+    {
+      "id": "int",
+      "calc": "(lo + hi) / 2",
+      "format": "$#M",
+      "kind": "derived",
+      "source": "Our arithmetic: midpoint of guidance",
+      "url": "https://s21.q4cdn.com/968238644/files/content_files/3Q26-Earnings-Slides-_v9_.pdf",
+      "asOf": "2026-09-30"
+    }
+  ],
+  "alt": {
+    "card": "FMC suspended a dividend worth {{div}} a year, but customers’ advance payments were {{adv}} at December 31, 2025, and interest is about {{int}} for 2026. Three crop protection jugs have areas that match those dollars. The investor looks at what is left for owners. The advisor looks at time and flexibility.",
+    "cover": "Cover for {{divlong}} Saved, {{advlong}} Assumed. A large highlighted jug stands for {{adv}} customers paid in advance, beside {{int}} of interest and the {{div}} dividend."
+  }
+}

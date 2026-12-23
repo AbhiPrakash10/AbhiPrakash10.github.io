@@ -1,0 +1,39 @@
+{
+  "slug": "floating-price", "date": "2026-11-25", "column": "synergies", "subject": "CrowdStrike and Zscaler",
+  "article": "The $43.9 Billion Price That Isn't Fixed",
+  "headline": "The {{ev}} Price That Isn’t Fixed",
+  "idea": { "big": "{{ratio}} shares", "line": "of CrowdStrike for each Zscaler share, so the dollar price keeps moving" },
+  "split": { "on": "The big test", "investor": "Will it pay back?", "advisor": "Will it close?",
+    "from": "Published text: \"One lens asks whether this transaction will close on these terms. The other asks whether an $11 billion premium comes back through cross-selling.\"" },
+  "art": { "draw": "share-swap", "sources": ["Merger announcement, November 23, 2026", "CrowdStrike closing prices"],
+    "credit": "Merger announcement and CrowdStrike closes to December 22, 2026; our math",
+    "proof": "Merger announcement and CrowdStrike closes to December 22, 2026. Values after November 20 are our arithmetic.",
+    "simplified": "Generic certificates; the extra strip is to scale." },
+  "numbers": [
+    { "id": "ev", "value": 43.9, "format": "$#.0\u00a0Billion", "kind": "sourced", "source": "Merger announcement, enterprise value", "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm", "asOf": "2026-11-20" },
+    { "id": "ratio", "value": 1.135, "format": "#.000", "kind": "sourced", "source": "Merger announcement, exchange ratio", "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm", "asOf": "2026-11-23" },
+    { "id": "extra", "calc": "ratio - 1", "format": "+#.000", "kind": "derived", "source": "Our arithmetic: ratio minus one share", "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm", "asOf": "2026-11-23" },
+    { "id": "v1", "value": 260.41, "format": "$#.00", "tag": "Nov 20", "kind": "sourced", "source": "Merger announcement, implied value at the November 20 close", "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm", "asOf": "2026-11-20" },
+    { "id": "c2", "value": 208.97, "format": "$#.00", "kind": "sourced", "source": "CrowdStrike close, November 23", "url": "https://ir.crowdstrike.com/stock/historical-price-lookup", "asOf": "2026-11-23" },
+    { "id": "c3", "value": 253.46, "format": "$#.00", "kind": "sourced", "source": "CrowdStrike close, December 22", "url": "https://ir.crowdstrike.com/stock/historical-price-lookup", "asOf": "2026-12-22" },
+    { "id": "v2", "calc": "c2 * ratio", "format": "$#.00", "tag": "Nov 23", "kind": "derived", "source": "Our arithmetic: close times ratio", "url": "https://ir.crowdstrike.com/stock/historical-price-lookup", "asOf": "2026-11-23" },
+    { "id": "v3", "calc": "c3 * ratio", "format": "$#.00", "tag": "Dec 22", "kind": "derived", "source": "Our arithmetic: close times ratio", "url": "https://ir.crowdstrike.com/stock/historical-price-lookup", "asOf": "2026-12-22" },
+    { "id": "prem", "value": 34, "format": "#%", "kind": "sourced", "source": "Merger announcement, premium to the prior Zscaler close", "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm", "asOf": "2026-11-20" },
+    { "id": "before", "calc": "v1 / (1 + prem / 100)", "format": "$#", "kind": "derived", "source": "Our arithmetic: offer value divided by one plus the premium", "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm", "asOf": "2026-11-20" },
+    { "id": "d2", "calc": "(1 - v2 / v1) * 100", "format": "−#.0%", "kind": "derived", "source": "Our arithmetic: change from November 20", "url": "https://ir.crowdstrike.com/stock/historical-price-lookup", "asOf": "2026-11-23" },
+    { "id": "d3", "calc": "(v3 / v1 - 1) * 100", "format": "+#.0%", "kind": "derived", "source": "Our arithmetic: change from November 20", "url": "https://ir.crowdstrike.com/stock/historical-price-lookup", "asOf": "2026-12-22" }
+  ],
+  "figures": [ {
+    "id": "offer-value", "type": "bars",
+    "title": "The same terms were worth {{v1}} a share, then {{v2}}, then {{v3}}",
+    "measure": "Value of {{ratio}} CrowdStrike shares per Zscaler share, in US dollars, at the close on each date",
+    "bars": [ { "id": "v1", "label": "November 20, 2026", "note": "Price in the announcement" }, { "id": "v2", "label": "November 23, 2026", "note": "First close after the news", "change": "{{d2}}" }, { "id": "v3", "label": "December 22, 2026", "note": "Latest close we checked", "change": "{{d3}}" } ],
+    "ref": { "id": "before", "label": ["Pre-offer:", "about {{before}}", "(estimate)"] },
+    "source": "Source: merger announcement, November 23, 2026, and CrowdStrike closing prices. As of December 22, 2026. Changes are from November 20. Values after that date and the estimate are our arithmetic.",
+    "alt": "Bar chart. The fixed ratio of {{ratio}} CrowdStrike shares made the offer worth {{v1}} per Zscaler share on November 20, {{v2}} on November 23, a change of {{d2}}, and {{v3}} on December 22, a change of {{d3}} from November 20. The terms did not change. Only the CrowdStrike price did."
+  } ],
+  "alt": {
+    "card": "Zscaler holders are owed {{ratio}} CrowdStrike shares for each share, not a fixed dollar amount, so the value moved from {{v1}} on November 20 to {{v2}} on November 23 and {{v3}} on December 22. One certificate is shown equal to one certificate plus a strip. The investor asks if the premium will pay back. The advisor asks if the deal will close.",
+    "cover": "Cover for The {{ev}} Price That Isn’t Fixed. One Zscaler share equals {{ratio}} CrowdStrike shares, and three price tags show the same offer worth {{v1}}, {{v2}} and {{v3}} on three dates."
+  }
+}
