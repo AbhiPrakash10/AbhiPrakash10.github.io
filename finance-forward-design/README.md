@@ -7,6 +7,7 @@ Approved by Abhi on December 23, 2026. Abhi still approves each piece before it 
 - Never show the rotation colors side by side as a strip. One column color per image; shared items such as the email banner use navy.
 - `stories/*.json` holds one story each: publication date, column, headline, big idea, split, drawing, carousel slides, numbers with source and as-of date, alt text. Text refers to numbers as `{{id}}`, so correcting a number once corrects every image. `status` marks a story made before its article was written.
 - `art/*.mjs` holds the drawings. `page.mjs` holds the layouts and the check that runs on every image. `chart.mjs` draws in-article bar charts, solid for actual and hatched for expected.
+- The Substack cover is 3:2 (1456x970), the shape Substack's homepage uses, and keeps everything that matters in the middle 762 pixels so the wider link preview does not cut it.
 - `node render.mjs` renders the card, Substack cover, link preview, carousel slides 2 and 3, figures, chart data and alt text into `out/`. `node render.mjs five-gates` renders one story.
 - `node classic.mjs carousel piece.json outdir` and `node classic.mjs article spec.json outdir` take the older input files. If a story file has the same article headline, the carousel opens with its drawn card and uses its color. Otherwise the headline fills the first slide.
 

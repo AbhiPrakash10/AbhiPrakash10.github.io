@@ -12,7 +12,7 @@ for (const f of files) {
   const s = loadStory(join(here, 'stories', f)), col = columnOn(s.column, s.date), draw = (await import(`./art/${s.art.draw}.mjs`)).default;
   const { card: k, cover: v, link: l, figure: g } = B.size, alt = [`Card: ${s.alt.card}`, `Cover: ${s.alt.cover}`];
   await cam.shoot(`${s.slug}-card`, card(s, col, draw), k.w, k.h);
-  await cam.shoot(`${s.slug}-cover`, cover(s, col, draw), v.w, v.h);
+  await cam.shoot(`${s.slug}-cover`, cover(s, col, draw, 800, (v.h - 800) / 2), v.w, v.h);
   await cam.shoot(`${s.slug}-link`, cover(s, col, draw, 765), l.w, l.h, l.w / v.w);
   if (s.slides) { await cam.shoot(`${s.slug}-slide2`, numbersSlide(s, col), k.w, k.h); alt.push('Slide 2: ' + s.slides.numbers.map(n => `${n.big}: ${n.text}`).join('. ') + '.'); }
   if (s.slides?.view) { await cam.shoot(`${s.slug}-slide3`, viewSlide(s, col), k.w, k.h); alt.push(`Slide 3: ${s.slides.view}`); }

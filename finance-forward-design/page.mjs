@@ -59,15 +59,15 @@ export const card = (s, col, draw) => {
 };
 
 // Cover: words on a bright page, drawing on a panel in the column's color. The left side stays light.
-export const cover = (s, col, draw, H = 816) => {
+export const cover = (s, col, draw, H = 800, pad = 0) => {
   const bg = C.paper, P = 866, aw = P - 88, ah = H - 386;
-  return `<div class="page" style="width:1456px;height:${H}px;background:${bg}">
-<div style="width:${1456 - P}px;padding:44px 40px 32px 52px;display:flex;flex-direction:column;${ground(bg, col, false)}">
+  return `<div class="page" style="width:1456px;height:${H + 2 * pad}px;background:${bg}">
+<div style="width:${1456 - P}px;padding:${pad + 44}px 40px ${pad + 32}px 52px;display:flex;flex-direction:column;${ground(bg, col, false)}">
 ${kicker(s, col, 32, true)}
 <h1 data-fit style="font-family:var(--serif);font-weight:600;font-size:84px;line-height:.98;letter-spacing:-.025em;margin-top:26px;height:${s.split ? Math.min(H - 520, 204) : H - 330}px;text-wrap:balance">${esc(s.headline)}</h1>
 <div style="margin-top:auto">${split(s, 44, true)}</div>
 <div class="foot" style="margin-top:26px">${seal(56, false)}${wordmark(36)}</div></div>
-<div style="width:${P}px;background:${C[col.band]};color:${C[col.on]};padding:40px 44px 28px;display:flex;flex-direction:column;${ground(C[col.band], col, true)}">
+<div style="width:${P}px;background:${C[col.band]};color:${C[col.on]};padding:${pad + 40}px 44px ${pad + 28}px;display:flex;flex-direction:column;${ground(C[col.band], col, true)}">
 <div style="display:flex;align-items:flex-end;gap:28px;height:150px"><div class="big" data-fit style="font-size:150px;flex:none;max-width:560px">${big(s.idea.big)}</div>${tag(s, 32)}</div>
 <div class="line" data-fit style="font-size:38px;margin-top:12px;height:84px">${esc(s.idea.line)}</div>
 <svg width="${aw}" height="${ah}" viewBox="0 0 ${aw} ${ah}" style="overflow:visible;margin-top:14px">${draw(s, { w: aw, h: ah, fs: 32, cover: true })}</svg>
@@ -124,7 +124,7 @@ export const listSlide = (s, col, page = '2') => `<div class="page" style="width
 ${s.slides.list.map((t, i) => `<div style="flex:1;display:flex;align-items:center;gap:34px;padding:0 ${B.margin}px;${i ? `border-top:3px solid ${C.rule}` : ''}"><span class="big" style="font-size:84px;width:62px">${i + 1}</span><p style="font-size:${s.slides.list.length > 5 ? 38 : 44}px;line-height:1.15;font-weight:600">${esc(t)}</p></div>`).join('')}
 <div style="padding:12px ${B.margin}px 30px;border-top:3px solid ${C.rule}">${footer(20)}</div></div>`;
 // Substack cover for a piece that has no drawing yet: the headline and four figures carry it.
-export const plainCover = (s, col) => `<div class="page" style="width:1456px;height:816px;background:${C.paper}">
+export const plainCover = (s, col) => `<div class="page" style="width:1456px;height:970px;background:${C.paper}">
 <div style="width:760px;padding:44px 52px 34px;display:flex;flex-direction:column">${kicker(s, col, 34, true)}<h1 data-fit style="font-family:var(--serif);font-weight:600;font-size:92px;line-height:1;letter-spacing:-.025em;text-wrap:balance;margin-top:30px;height:390px"><span>${esc(s.lines.join(' '))}</span></h1><p style="font-size:33px;line-height:1.25">${esc(s.dek)}</p><div class="foot" style="margin-top:auto">${seal(54, false)}${wordmark(40)}</div></div>
 <div style="width:696px;background:${C[col.band]};color:${C[col.on]};padding:44px 48px 30px;display:flex;flex-direction:column"><div class="big" data-fit style="font-size:170px;margin-top:14px">${big(s.stats[0].big)}</div><p style="font-size:36px;line-height:1.2;font-weight:600;margin-top:18px">${esc(s.stats[0].text)}</p>
 ${s.stats.slice(1).map(n => `<div style="display:flex;align-items:center;gap:28px;border-top:3px solid currentColor;margin-top:22px;padding-top:16px"><span class="num" style="font-size:44px;font-weight:500;width:210px;flex:none">${esc(n.big)}</span><span style="font-size:32px;line-height:1.15">${esc(n.text)}</span></div>`).join('')}
