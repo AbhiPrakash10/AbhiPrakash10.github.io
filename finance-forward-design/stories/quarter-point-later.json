@@ -1,0 +1,196 @@
+{
+  "slug": "quarter-point-later",
+  "date": "2026-12-19",
+  "column": "foundation",
+  "subject": "The Fed and bond funds",
+  "article": "A Quarter Point Later: What the Fed’s Hike Changes for an Index Fund Holder",
+  "headline": "A Quarter Point Later",
+  "idea": {
+    "big": "{{mbig}} months",
+    "line": "of yield would earn back a bond fund’s drop from a quarter-point rise"
+  },
+  "split": {
+    "on": "Shorten the bonds?",
+    "investor": "A forecast in disguise",
+    "advisor": "Avoid another drop",
+    "from": "Article, Where they disagree: \"on whether to shorten bond duration... The advisor sees an easy way to avoid another markdown. The investor sees a rate forecast in disguise.\""
+  },
+  "art": {
+    "draw": "brick-year",
+    "sources": [
+      "iShares Core U.S. Aggregate Bond ETF characteristics, December 18, 2026",
+      "Federal Reserve statement, December 9, 2026"
+    ],
+    "credit": "Fund data at December 18, 2026; our estimate",
+    "proof": "Fund data at December 18, 2026. The drop and the months are our estimates, if yields across the fund rise a quarter point.",
+    "simplified": "Each brick is one month of the fund’s yield."
+  },
+  "slides": {
+    "numbers": [
+      {
+        "big": "{{range}}",
+        "text": "top of the Fed’s new target range, up a quarter point on December 9, 2026"
+      },
+      {
+        "big": "{{drop}}",
+        "text": "estimated price drop in a broad bond index fund if its yields rise a quarter point"
+      },
+      {
+        "big": "{{mbig}} months",
+        "text": "of the fund’s yield to earn that drop back, by our estimate"
+      }
+    ],
+    "source": "Federal Reserve, December 9, 2026. Fund duration and yield at December 18, 2026. The drop and the months are our math.",
+    "view": "I treat a hike like this as a check-up, not a trigger.",
+    "viewLabel": "My view"
+  },
+  "numbers": [
+    {
+      "id": "range",
+      "value": 4.25,
+      "format": "#.00%",
+      "kind": "sourced",
+      "source": "Top of the federal funds target range",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "hike",
+      "value": 0.25,
+      "format": "#.00",
+      "kind": "sourced",
+      "source": "Size of the increase, percentage points",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dur",
+      "value": 5.69,
+      "format": "#.00",
+      "kind": "sourced",
+      "source": "Effective duration, years",
+      "url": "https://www.blackrock.com/us/financial-professionals/products/239458/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "ytm",
+      "value": 5.37,
+      "format": "#.00%",
+      "kind": "sourced",
+      "source": "Average yield to maturity",
+      "url": "https://www.blackrock.com/us/financial-professionals/products/239458/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "drop",
+      "calc": "dur * hike",
+      "format": "#.0%",
+      "kind": "estimate",
+      "source": "Our arithmetic: duration times a quarter point",
+      "url": "https://www.blackrock.com/us/financial-professionals/products/239458/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "months",
+      "calc": "dur * hike / ytm * 12",
+      "format": "#.0",
+      "kind": "estimate",
+      "source": "Our arithmetic: drop divided by yield, times twelve",
+      "url": "https://www.blackrock.com/us/financial-professionals/products/239458/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "mbig",
+      "calc": "dur * hike / ytm * 12",
+      "format": "#",
+      "kind": "estimate",
+      "source": "Our arithmetic: drop divided by yield, times twelve",
+      "url": "https://www.blackrock.com/us/financial-professionals/products/239458/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "id": "d26",
+      "value": 4.1,
+      "format": "#.0%",
+      "kind": "sourced",
+      "source": "Median projection, end of 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "d27",
+      "value": 4.6,
+      "format": "#.0%",
+      "kind": "sourced",
+      "source": "Median projection, end of 2027",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "d28",
+      "value": 4.1,
+      "format": "#.0%",
+      "kind": "sourced",
+      "source": "Median projection, end of 2028",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "d29",
+      "value": 3.6,
+      "format": "#.0%",
+      "kind": "sourced",
+      "source": "Median projection, end of 2029",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "s27",
+      "value": 4.1,
+      "format": "#.0%",
+      "kind": "sourced",
+      "source": "September median for end of 2027",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "asOf": "2026-09-16"
+    }
+  ],
+  "figures": [
+    {
+      "id": "rate-path",
+      "type": "bars",
+      "title": "Fed officials see a peak of {{d27}} in 2027, then cuts",
+      "measure": "Median projection for the federal funds rate at the end of each year, percent",
+      "bars": [
+        {
+          "id": "d26",
+          "label": "2026",
+          "note": "After the last hike"
+        },
+        {
+          "id": "d27",
+          "label": "2027",
+          "note": "{{s27}} in September",
+          "expected": true
+        },
+        {
+          "id": "d28",
+          "label": "2028",
+          "note": "Projection",
+          "expected": true
+        },
+        {
+          "id": "d29",
+          "label": "2029",
+          "note": "Projection",
+          "expected": true
+        }
+      ],
+      "source": "Source: Federal Reserve, Summary of Economic Projections, December 9, 2026. These are officials’ projections, not commitments.",
+      "alt": "Bar chart of the median Fed projection for year-end rates: {{d26}} in 2026, {{d27}} in 2027, {{d28}} in 2028 and {{d29}} in 2029."
+    }
+  ],
+  "alt": {
+    "card": "If yields rise a quarter point, a broad bond index fund would drop about {{drop}}, and about {{months}} months of its yield would earn that back. A foundation wall of twelve bricks, one per month, has the first {{months}} filled. The investor calls shortening bonds a forecast in disguise. The advisor sees a way to avoid another drop.",
+    "cover": "Cover for A Quarter Point Later. A wall of twelve monthly bricks shows about {{months}} months needed to earn back a {{drop}} price drop."
+  }
+}

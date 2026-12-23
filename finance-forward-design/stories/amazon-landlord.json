@@ -1,0 +1,27 @@
+{
+  "slug": "amazon-landlord", "date": "2026-12-04", "column": "bricks-and-box-scores", "subject": "Data center leases",
+  "article": "Amazon's New Landlord: What 7% Buys",
+  "headline": "Amazon’s New Landlord: What {{cap}} Buys",
+  "idea": { "big": "{{term}} years", "line": "of rent roughly equals the price, so the return depends on what comes next" },
+  "split": { "on": "Year {{next}}", "investor": "Buildings may date", "advisor": "Expects renewal",
+    "from": "Published text: \"They part ways on the thirteenth.\" The advisor sees renewal as the likelier outcome; the investor sees buildings a design generation or two behind." },
+  "art": { "draw": "rent-hall", "sources": ["Buyer's transaction summary and Form 8-K"],
+    "credit": "Company filings, December 2026. Rent by year is our arithmetic.",
+    "proof": "Company filings, December 2026. Yearly rent is our arithmetic, before costs and debt.",
+    "simplified": "All {{halls}} buildings drawn as one hall, to scale by dollars." },
+  "numbers": [
+    { "id": "price", "value": 5.0, "format": "$#.0B", "kind": "sourced", "source": "Transaction summary, gross value of the whole portfolio", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000210016126000015/bxdc-transactionsummary.htm", "asOf": "2026-12-18" },
+    { "id": "cap", "value": 7, "format": "#%", "kind": "sourced", "source": "Transaction summary, initial capitalization rate", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000210016126000015/bxdc-transactionsummary.htm", "asOf": "2026-12-18" },
+    { "id": "step", "value": 2.75, "format": "#.00%", "kind": "sourced", "source": "Form 8-K, yearly rent increase", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778d8k.htm", "asOf": "2026-12-18" },
+    { "id": "term", "value": 12, "format": "#", "kind": "sourced", "source": "Form 8-K, weighted average initial lease term in years", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778d8k.htm", "asOf": "2026-12-18" },
+    { "id": "halls", "value": 13, "format": "#", "kind": "sourced", "source": "Form 8-K, number of buildings", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778d8k.htm", "asOf": "2026-12-18" },
+    { "id": "next", "calc": "term + 1", "format": "#", "kind": "derived", "source": "Our arithmetic: first year after the average initial term", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778d8k.htm", "asOf": "2026-12-18" },
+    { "id": "rent1", "calc": "price * 1000 * cap / 100", "format": "$#M", "kind": "derived", "source": "Our arithmetic: price times initial cap rate", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000210016126000015/bxdc-transactionsummary.htm", "asOf": "2026-12-18" },
+    { "id": "rent12", "calc": "rent1 * (1 + step / 100) ** (term - 1)", "format": "$#M", "kind": "derived", "source": "Our arithmetic: first-year rent raised by the yearly increase", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778d8k.htm", "asOf": "2026-12-18" },
+    { "id": "rentAll", "calc": "rent1 * ((1 + step / 100) ** term - 1) / (step / 100) / 1000", "format": "$#.0B", "kind": "derived", "source": "Our arithmetic: all years added, not discounted", "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778d8k.htm", "asOf": "2026-12-18" }
+  ],
+  "alt": {
+    "card": "{{term}} years of contracted rent, about {{rentAll}}, roughly equals the {{price}} price of the data center portfolio Amazon leases, so the return depends on what happens in year {{next}}. A data center hall as wide as the price is filled by {{term}} bays, one for each year of rent. The investor thinks the buildings may date. The advisor thinks renewal is likely.",
+    "cover": "Cover for Amazon’s New Landlord: What {{cap}} Buys. A data center hall as wide as the {{price}} price is almost filled by {{term}} years of rent, with an open question from year {{next}} on."
+  }
+}

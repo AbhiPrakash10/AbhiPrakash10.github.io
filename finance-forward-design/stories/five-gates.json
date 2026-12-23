@@ -1,0 +1,29 @@
+{
+  "slug": "five-gates", "date": "2026-11-23", "column": "innovation-station", "subject": "Pre-seed rounds", "tag": "Illustration",
+  "article": "https://financeforward1.substack.com/p/five-gates-to-the-wire-9a6",
+  "headline": "Five Gates to the Wire",
+  "idea": { "big": "{{total}}", "line": "of the company is spoken for before anyone negotiates a price" },
+  "split": { "on": "The cap", "investor": "Wants it low", "advisor": "Asks who leads",
+    "from": "Published text: the investor wants the cap low enough that a win is big. The advisor section is about how the round is built: who leads, how much, and who adds value beyond money." },
+  "art": { "draw": "ownership-table", "sources": ["Our arithmetic on three example SAFEs from the article"],
+    "credit": "Our arithmetic on three example SAFEs, December 23, 2026",
+    "proof": "Our arithmetic on three example SAFEs, December 23, 2026",
+    "simplified": "Slices are true shares. Employee shares left out." },
+  "numbers": [
+    { "id": "amt1", "value": 250, "format": "$#K", "kind": "illustration", "source": "Example in the published article", "asOf": "2026-12-23" },
+    { "id": "amt2", "value": 500, "format": "$#K", "kind": "illustration", "source": "Example in the published article", "asOf": "2026-12-23" },
+    { "id": "amt3", "value": 1, "format": "$#M", "kind": "illustration", "source": "Example in the published article", "asOf": "2026-12-23" },
+    { "id": "cap1", "value": 5, "format": "$#M", "kind": "illustration", "source": "Example in the published article", "asOf": "2026-12-23" },
+    { "id": "cap2", "value": 8, "format": "$#M", "kind": "illustration", "source": "Example in the published article", "asOf": "2026-12-23" },
+    { "id": "cap3", "value": 10, "format": "$#M", "kind": "illustration", "source": "Example in the published article; Carta puts the 2025 median cap near $10M for rounds of $250K to $1M", "url": "https://carta.com/data/state-of-pre-seed-2025/", "asOf": "2026-12-23" },
+    { "id": "safe1", "calc": "amt1 / (cap1 * 1000) * 100", "format": "#%", "kind": "illustration", "source": "Our arithmetic: check divided by post-money cap", "asOf": "2026-12-23" },
+    { "id": "safe2", "calc": "amt2 / (cap2 * 1000) * 100", "format": "#.00%", "kind": "illustration", "source": "Our arithmetic: check divided by post-money cap", "asOf": "2026-12-23" },
+    { "id": "safe3", "calc": "amt3 / cap3 * 100", "format": "#%", "kind": "illustration", "source": "Our arithmetic: check divided by post-money cap", "asOf": "2026-12-23" },
+    { "id": "total", "calc": "safe1 + safe2 + safe3", "format": "#.00%", "kind": "illustration", "source": "Our arithmetic: the three shares added", "asOf": "2026-12-23" },
+    { "id": "left", "calc": "100 - total", "format": "#.00%", "kind": "illustration", "source": "Our arithmetic: what remains", "asOf": "2026-12-23" }
+  ],
+  "alt": {
+    "card": "Three early SAFE checks add up to {{total}} of a company before a priced round is negotiated. A round table seen from above has three slices cut to their true shares: {{safe1}}, {{safe2}} and {{safe3}}. This is an illustration. On the cap, the investor wants it low and the advisor asks who leads the round.",
+    "cover": "Cover for Five Gates to the Wire. A round table seen from above shows {{total}} of a company already promised to three SAFE holders, with {{left}} left before the priced round. Illustration."
+  }
+}
