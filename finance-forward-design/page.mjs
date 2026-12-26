@@ -58,7 +58,7 @@ export const card = (s, col, draw) => {
 <div class="foot" style="margin:24px 0 30px">${seal(58, false)}${wordmark(36)}<small style="font-size:22px;color:${C.muted}">${B.disclaimer}</small></div></div></div>`;
 };
 
-// Cover: words on a bright page, drawing on a panel in the column's color. The left side stays light.
+// Cover: words on a bright page, drawing on a panel in the column's color. The left side stays light. The tag, if any, sits top right, level with the column label.
 export const cover = (s, col, draw, H = 800, pad = 0) => {
   const bg = C.paper, P = 866, aw = P - 88, ah = H - 386;
   return `<div class="page" style="width:1456px;height:${H + 2 * pad}px;background:${bg}">
@@ -67,8 +67,9 @@ ${kicker(s, col, 32, true)}
 <h1 data-fit style="font-family:var(--serif);font-weight:600;font-size:84px;line-height:.98;letter-spacing:-.025em;margin-top:26px;height:${s.split ? Math.min(H - 520, 204) : H - 330}px;text-wrap:balance">${esc(s.headline)}</h1>
 <div style="margin-top:auto">${split(s, 44, true)}</div>
 <div class="foot" style="margin-top:26px">${seal(56, false)}${wordmark(36)}</div></div>
-<div style="width:${P}px;background:${C[col.band]};color:${C[col.on]};padding:${pad + 40}px 44px ${pad + 28}px;display:flex;flex-direction:column;${ground(C[col.band], col, true)}">
-<div style="display:flex;align-items:flex-end;gap:28px;height:150px"><div class="big" data-fit style="font-size:150px;flex:none;max-width:560px">${big(s.idea.big)}</div>${tag(s, 32)}</div>
+<div style="position:relative;width:${P}px;background:${C[col.band]};color:${C[col.on]};padding:${pad + 40}px 44px ${pad + 28}px;display:flex;flex-direction:column;${ground(C[col.band], col, true)}">
+<div style="display:flex;align-items:flex-end;gap:28px;height:150px"><div class="big" data-fit style="font-size:150px;flex:none;max-width:560px">${big(s.idea.big)}</div></div>
+${s.tag ? `<div style="position:absolute;top:${pad + 44}px;right:44px;display:flex">${tag(s, 32)}</div>` : ''}
 <div class="line" data-fit style="font-size:38px;margin-top:12px;height:84px">${esc(s.idea.line)}</div>
 <svg width="${aw}" height="${ah}" viewBox="0 0 ${aw} ${ah}" style="overflow:visible;margin-top:14px">${draw(s, { w: aw, h: ah, fs: 32, cover: true })}</svg>
 <small style="font-size:22px;line-height:1.25;margin-top:auto">${esc(s.art.credit)}<br>${B.disclaimer}</small></div></div>`;
